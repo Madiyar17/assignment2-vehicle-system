@@ -13,8 +13,8 @@ public abstract class Vehicle {
     public abstract void stopEngine();
 
     public void displayInfo() {
-        System.out.println(brand);
-        System.out.println(year);
+        System.out.println("Brand: " + brand);
+        System.out.println("Year: " + year);
     }
 
     public String getBrand() {

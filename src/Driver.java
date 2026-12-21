@@ -8,8 +8,8 @@ public class Driver {
     }
 
     public void displayDriverInfo() {
-        System.out.println(name);
-        System.out.println(licenseNumber);
+        System.out.println("Driver: " + name);
+        System.out.println("License: " + licenseNumber);
 
     }
 }

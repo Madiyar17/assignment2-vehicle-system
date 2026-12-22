@@ -1,3 +1,4 @@
+// Abstract superclass: shared data and rules for all vehicles
 public abstract class Vehicle {
     protected String brand;
     protected int year;
@@ -8,8 +9,10 @@ public abstract class Vehicle {
         this.year = year;
     }
 
+    // Abstract: every subclass must provide its own version
     public abstract void startEngine();
 
+    // Abstract: every subclass must provide its own version
     public abstract void stopEngine();
 
     public void displayInfo() {

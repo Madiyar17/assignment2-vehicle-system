@@ -11,6 +11,7 @@ public class Main {
         motorcycle.setDriver(driver2);
         truck.setDriver(driver1);
 
+        // One array of the base type holds all vehicle types
         Vehicle[] vehicles = {car, motorcycle, truck};
 
         for (Vehicle v : vehicles) {
@@ -18,6 +19,7 @@ public class Main {
             v.displayInfo();
             v.stopEngine();
 
+            // Null check: a vehicle may have no driver
             if (v.getDriver() != null) {
                 v.getDriver().displayDriverInfo();
             } else {
